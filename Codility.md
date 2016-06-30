@@ -1,0 +1,1 @@
+[EquiLeader](EquiLeader), where it is required to find maximum number of division points of a vector such that resulting sub vectors have the same leader. Leader is the number that should be more than half of the vector.
